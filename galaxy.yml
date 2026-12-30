@@ -1,0 +1,21 @@
+namespace: data219
+name: keepass_http
+version: 1.0.0
+readme: README.md
+authors:
+  - Jan Markmann (@data219)
+description: Controller-local KeePassHTTP lookup through keepasshttp-cli
+license:
+  - GPL-3.0-or-later
+tags:
+  - security
+  - secrets
+  - keepass
+dependencies: {}
+repository: https://github.com/data219/ansible-collection-keepass-http
+issues: https://github.com/data219/ansible-collection-keepass-http/issues
+build_ignore:
+  - .github
+  - .gitignore
+  - tests
+  - dist
